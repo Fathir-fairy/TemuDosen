@@ -81,8 +81,8 @@ TemuDosen/
 │   ├── route.php           # pengatur halaman (?page=...) dan dashboard
 │   ├── slot.php            # daftar slot + cari (Read)
 │   ├── form-slot.php       # tambah slot (Create)
-│   ├── edit-slot.php       # ubah slot (Update)
-│   ├── hapus-slot.php      # hapus slot (Delete)
+│   ├── edit-form.php       # ubah slot (Update)
+│   ├── hapus-form.php      # hapus slot (Delete)
 │   ├── booking.php         # daftar permintaan booking + cari (Read)
 │   └── proses-booking.php  # setujui, tolak, selesai, batalkan (Update)
 └── mahasiswa/
